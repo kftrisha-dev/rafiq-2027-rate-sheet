@@ -68,7 +68,8 @@
 
     .badge {
       display: inline-block;
-      margin-bottom: 9px;
+      margin-top: 9px;
+      margin-bottom: 0;
       padding: 4px 7px;
       border-radius: 999px;
       background: var(--terracotta);
@@ -262,8 +263,8 @@
 
       card.innerHTML = `
         <div class="card-top">
-          ${badge}
           <h2>${item.name}</h2>
+          ${badge}
         </div>
         <p class="price-label">Early Bird Rate</p>
         <p class="early-price">${item.earlyBird}</p>
