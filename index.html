@@ -64,7 +64,7 @@
 
     .card.launch { background: #eee5df; }
 
-    .card-top { min-height: 76px; }
+    .card-top { min-height: 78px; }
 
     .badge {
       display: inline-block;
@@ -76,6 +76,10 @@
       font: 500 .62rem/1.2 "Oswald", sans-serif;
       letter-spacing: .06em;
       text-transform: uppercase;
+    }
+
+    .badge-placeholder {
+      visibility: hidden;
     }
 
     h2 {
@@ -247,9 +251,10 @@
         (item.featured ? " featured" : "") +
         (item.launch ? " launch" : "");
 
+      // Reserve the same badge space on every card so all titles align.
       const badge = item.badge
         ? `<span class="badge">${item.badge}</span>`
-        : "";
+        : `<span class="badge badge-placeholder" aria-hidden="true">Most Popular</span>`;
 
       const perVideo = item.perVideo
         ? `<p class="per-video">(${item.perVideo})</p>`
